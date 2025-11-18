@@ -28,13 +28,35 @@
         /// </summary>
         private void InitializeComponent()
         {
+            panel1 = new Panel();
+            flowLayoutPanel1 = new FlowLayoutPanel();
             SuspendLayout();
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Purple;
+            panel1.Dock = DockStyle.Left;
+            panel1.Location = new Point(0, 57);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(134, 551);
+            panel1.TabIndex = 27;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.BackColor = Color.Purple;
+            flowLayoutPanel1.Dock = DockStyle.Top;
+            flowLayoutPanel1.Location = new Point(0, 0);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(1099, 57);
+            flowLayoutPanel1.TabIndex = 26;
             // 
             // FormCabecera
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1099, 608);
+            Controls.Add(panel1);
+            Controls.Add(flowLayoutPanel1);
             FormBorderStyle = FormBorderStyle.None;
             Name = "FormCabecera";
             Text = "FormCabecera";
@@ -42,5 +64,8 @@
         }
 
         #endregion
+
+        private Panel panel1;
+        private FlowLayoutPanel flowLayoutPanel1;
     }
 }

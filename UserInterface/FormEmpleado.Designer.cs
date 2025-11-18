@@ -28,19 +28,44 @@
         /// </summary>
         private void InitializeComponent()
         {
+            labelCodigo = new Label();
+            txtCodigo = new TextBox();
             SuspendLayout();
+            // 
+            // labelCodigo
+            // 
+            labelCodigo.AutoSize = true;
+            labelCodigo.Font = new Font("Segoe UI Historic", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            labelCodigo.Location = new Point(161, 66);
+            labelCodigo.Name = "labelCodigo";
+            labelCodigo.Size = new Size(77, 28);
+            labelCodigo.TabIndex = 0;
+            labelCodigo.Text = "Codigo";
+            // 
+            // txtCodigo
+            // 
+            txtCodigo.Location = new Point(280, 70);
+            txtCodigo.Name = "txtCodigo";
+            txtCodigo.Size = new Size(125, 27);
+            txtCodigo.TabIndex = 1;
             // 
             // FormEmpleado
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(txtCodigo);
+            Controls.Add(labelCodigo);
             FormBorderStyle = FormBorderStyle.None;
             Name = "FormEmpleado";
             Text = "FormEmpleado";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Label labelCodigo;
+        private TextBox txtCodigo;
     }
 }
