@@ -1,3 +1,5 @@
+
+
 namespace UserInterface
 {
     public partial class FormMenu : Form
@@ -94,10 +96,15 @@ namespace UserInterface
         // --- Constructor ---
 
         public FormMenu()
+
+
         {
             InitializeComponent();
             this.DoubleBuffered = true;
             this.SetStyle(ControlStyles.ResizeRedraw, true);
+
+
+
 
             if (btnIngreso != null)
             {
@@ -578,5 +585,32 @@ namespace UserInterface
             this.Close();
 
         }
+        // Dentro de la clase partial class FormMenu
+        private void button7_Click(object sender, EventArgs e)
+        {
+            // Lógica para Reporte de Nómina
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            // Lógica para Reporte de Contabilidad
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            // Lógica para Balance
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            // Lógica para Cuenta
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            // Lógica para Tipo Cuenta
+        }
+
+
     }
 }

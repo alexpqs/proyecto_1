@@ -1,4 +1,7 @@
-﻿namespace UserInterface
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace UserInterface
 {
     partial class FormMenu
     {
@@ -33,18 +36,18 @@
             panelHijo = new Panel();
             panelMenu = new Panel();
             panelNomina = new Panel();
-            btnReporteNomina = new Button();
+            btnReporteNomina = new Button(); // CORREGIDO: Usar btnReporteNomina
             btnValor = new Button();
-            btnCabeceraNomina = new Button();
+            btnCabeceraNomina = new Button(); // CORREGIDO: Usar btnCabeceraNomina
             btnEmpleado = new Button();
             btnIngreso = new Button();
             btnNomina = new Button();
             panelContabilidad = new Panel();
-            btnReporteContabilidad = new Button();
+            btnReporteContabilidad = new Button(); // CORREGIDO: Usar btnReporteContabilidad
             btnEstado = new Button();
-            btnBalance = new Button();
-            btnCuenta = new Button();
-            btnTipoCuenta = new Button();
+            btnBalance = new Button(); // CORREGIDO: Usar btnBalance
+            btnCuenta = new Button(); // CORREGIDO: Usar btnCuenta
+            btnTipoCuenta = new Button(); // CORREGIDO: Usar btnTipoCuenta
             btnContabilidad = new Button();
             panelBiblioteca = new Panel();
             btnReporte = new Button();
@@ -130,11 +133,11 @@
             btnReporteNomina.FlatStyle = FlatStyle.Flat;
             btnReporteNomina.Font = new Font("Segoe UI Symbol", 11.25F);
             btnReporteNomina.ForeColor = SystemColors.AppWorkspace;
-            btnReporteNomina.Location = new Point(0, 109);
+            btnReporteNomina.Location = new Point(0, 146); // Ajuste de posición (si los botones anteriores suman 146)
             btnReporteNomina.Name = "btnReporteNomina";
-            btnReporteNomina.Padding = new Padding(40, 0, 0, 0);
+            btnReporteNomina.Padding = new Padding(46, 0, 0, 0);
             btnReporteNomina.RightToLeft = RightToLeft.No;
-            btnReporteNomina.Size = new Size(240, 26);
+            btnReporteNomina.Size = new Size(274, 35); // Ajuste de tamaño para consistencia
             btnReporteNomina.TabIndex = 6;
             btnReporteNomina.Text = "Reporte";
             btnReporteNomina.TextAlign = ContentAlignment.MiddleLeft;
@@ -162,20 +165,20 @@
             // 
             // btnCabeceraNomina
             // 
-            button6.Dock = DockStyle.Top;
-            button6.FlatAppearance.BorderSize = 0;
-            button6.FlatStyle = FlatStyle.Flat;
-            button6.Font = new Font("Segoe UI Symbol", 11.25F);
-            button6.ForeColor = SystemColors.AppWorkspace;
-            button6.Location = new Point(0, 57);
-            button6.Name = "button6";
-            button6.Padding = new Padding(40, 0, 0, 0);
-            button6.RightToLeft = RightToLeft.No;
-            button6.Size = new Size(240, 26);
-            button6.TabIndex = 4;
-            button6.Text = "Cabecera";
-            button6.TextAlign = ContentAlignment.MiddleLeft;
-            button6.UseVisualStyleBackColor = true;
+            btnCabeceraNomina.Dock = DockStyle.Top;
+            btnCabeceraNomina.FlatAppearance.BorderSize = 0;
+            btnCabeceraNomina.FlatStyle = FlatStyle.Flat;
+            btnCabeceraNomina.Font = new Font("Segoe UI Symbol", 11.25F);
+            btnCabeceraNomina.ForeColor = SystemColors.AppWorkspace;
+            btnCabeceraNomina.Location = new Point(0, 76); // Ajuste de posición
+            btnCabeceraNomina.Name = "btnCabeceraNomina";
+            btnCabeceraNomina.Padding = new Padding(46, 0, 0, 0);
+            btnCabeceraNomina.RightToLeft = RightToLeft.No;
+            btnCabeceraNomina.Size = new Size(274, 35); // Ajuste de tamaño
+            btnCabeceraNomina.TabIndex = 4;
+            btnCabeceraNomina.Text = "Cabecera";
+            btnCabeceraNomina.TextAlign = ContentAlignment.MiddleLeft;
+            btnCabeceraNomina.UseVisualStyleBackColor = true;
             // 
             // btnEmpleado
             // 
@@ -249,21 +252,21 @@
             // 
             // btnReporteContabilidad
             // 
-            button5.Dock = DockStyle.Top;
-            button5.FlatAppearance.BorderSize = 0;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Segoe UI Symbol", 11.25F);
-            button5.ForeColor = SystemColors.AppWorkspace;
-            button5.Location = new Point(0, 104);
-            button5.Name = "button5";
-            button5.Padding = new Padding(40, 0, 0, 0);
-            button5.RightToLeft = RightToLeft.No;
-            button5.Size = new Size(240, 26);
-            button5.TabIndex = 6;
-            button5.Text = "Reporte";
-            button5.TextAlign = ContentAlignment.MiddleLeft;
-            button5.UseVisualStyleBackColor = true;
-            button5.Click += button5_Click;
+            btnReporteContabilidad.Dock = DockStyle.Top;
+            btnReporteContabilidad.FlatAppearance.BorderSize = 0;
+            btnReporteContabilidad.FlatStyle = FlatStyle.Flat;
+            btnReporteContabilidad.Font = new Font("Segoe UI Symbol", 11.25F);
+            btnReporteContabilidad.ForeColor = SystemColors.AppWorkspace;
+            btnReporteContabilidad.Location = new Point(0, 140); // Ajuste de posición
+            btnReporteContabilidad.Name = "btnReporteContabilidad";
+            btnReporteContabilidad.Padding = new Padding(46, 0, 0, 0); // Ajuste de padding
+            btnReporteContabilidad.RightToLeft = RightToLeft.No;
+            btnReporteContabilidad.Size = new Size(274, 35); // Ajuste de tamaño
+            btnReporteContabilidad.TabIndex = 6;
+            btnReporteContabilidad.Text = "Reporte";
+            btnReporteContabilidad.TextAlign = ContentAlignment.MiddleLeft;
+            btnReporteContabilidad.UseVisualStyleBackColor = true;
+            btnReporteContabilidad.Click += button5_Click;
             // 
             // btnEstado
             // 
@@ -286,57 +289,57 @@
             // 
             // btnBalance
             // 
-            button2.Dock = DockStyle.Top;
-            button2.FlatAppearance.BorderSize = 0;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Segoe UI Symbol", 11.25F);
-            button2.ForeColor = SystemColors.AppWorkspace;
-            button2.Location = new Point(0, 52);
-            button2.Name = "button2";
-            button2.Padding = new Padding(40, 0, 0, 0);
-            button2.RightToLeft = RightToLeft.No;
-            button2.Size = new Size(240, 26);
-            button2.TabIndex = 4;
-            button2.Text = "Balance";
-            button2.TextAlign = ContentAlignment.MiddleLeft;
-            button2.UseVisualStyleBackColor = true;
-            button2.Click += button2_Click;
+            btnBalance.Dock = DockStyle.Top;
+            btnBalance.FlatAppearance.BorderSize = 0;
+            btnBalance.FlatStyle = FlatStyle.Flat;
+            btnBalance.Font = new Font("Segoe UI Symbol", 11.25F);
+            btnBalance.ForeColor = SystemColors.AppWorkspace;
+            btnBalance.Location = new Point(0, 70); // Ajuste de posición
+            btnBalance.Name = "btnBalance";
+            btnBalance.Padding = new Padding(46, 0, 0, 0); // Ajuste de padding
+            btnBalance.RightToLeft = RightToLeft.No;
+            btnBalance.Size = new Size(274, 35); // Ajuste de tamaño
+            btnBalance.TabIndex = 4;
+            btnBalance.Text = "Balance";
+            btnBalance.TextAlign = ContentAlignment.MiddleLeft;
+            btnBalance.UseVisualStyleBackColor = true;
+            btnBalance.Click += button2_Click;
             // 
             // btnCuenta
             // 
-            button3.Dock = DockStyle.Top;
-            button3.FlatAppearance.BorderSize = 0;
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Font = new Font("Segoe UI Symbol", 11.25F);
-            button3.ForeColor = SystemColors.AppWorkspace;
-            button3.Location = new Point(0, 26);
-            button3.Name = "button3";
-            button3.Padding = new Padding(40, 0, 0, 0);
-            button3.RightToLeft = RightToLeft.No;
-            button3.Size = new Size(240, 26);
-            button3.TabIndex = 3;
-            button3.Text = "Cuenta";
-            button3.TextAlign = ContentAlignment.MiddleLeft;
-            button3.UseVisualStyleBackColor = true;
-            button3.Click += button3_Click;
+            btnCuenta.Dock = DockStyle.Top;
+            btnCuenta.FlatAppearance.BorderSize = 0;
+            btnCuenta.FlatStyle = FlatStyle.Flat;
+            btnCuenta.Font = new Font("Segoe UI Symbol", 11.25F);
+            btnCuenta.ForeColor = SystemColors.AppWorkspace;
+            btnCuenta.Location = new Point(0, 35); // Ajuste de posición
+            btnCuenta.Name = "btnCuenta";
+            btnCuenta.Padding = new Padding(46, 0, 0, 0); // Ajuste de padding
+            btnCuenta.RightToLeft = RightToLeft.No;
+            btnCuenta.Size = new Size(274, 35); // Ajuste de tamaño
+            btnCuenta.TabIndex = 3;
+            btnCuenta.Text = "Cuenta";
+            btnCuenta.TextAlign = ContentAlignment.MiddleLeft;
+            btnCuenta.UseVisualStyleBackColor = true;
+            btnCuenta.Click += button3_Click;
             // 
             // btnTipoCuenta
             // 
-            button4.Dock = DockStyle.Top;
-            button4.FlatAppearance.BorderSize = 0;
-            button4.FlatStyle = FlatStyle.Flat;
-            button4.Font = new Font("Segoe UI Symbol", 11.25F);
-            button4.ForeColor = SystemColors.AppWorkspace;
-            button4.Location = new Point(0, 0);
-            button4.Name = "button4";
-            button4.Padding = new Padding(40, 0, 0, 0);
-            button4.RightToLeft = RightToLeft.No;
-            button4.Size = new Size(240, 26);
-            button4.TabIndex = 2;
-            button4.Text = "Tipo Cuenta";
-            button4.TextAlign = ContentAlignment.MiddleLeft;
-            button4.UseVisualStyleBackColor = true;
-            button4.Click += button4_Click;
+            btnTipoCuenta.Dock = DockStyle.Top;
+            btnTipoCuenta.FlatAppearance.BorderSize = 0;
+            btnTipoCuenta.FlatStyle = FlatStyle.Flat;
+            btnTipoCuenta.Font = new Font("Segoe UI Symbol", 11.25F);
+            btnTipoCuenta.ForeColor = SystemColors.AppWorkspace;
+            btnTipoCuenta.Location = new Point(0, 0);
+            btnTipoCuenta.Name = "btnTipoCuenta";
+            btnTipoCuenta.Padding = new Padding(46, 0, 0, 0); // Ajuste de padding
+            btnTipoCuenta.RightToLeft = RightToLeft.No;
+            btnTipoCuenta.Size = new Size(274, 35); // Ajuste de tamaño
+            btnTipoCuenta.TabIndex = 2;
+            btnTipoCuenta.Text = "Tipo Cuenta";
+            btnTipoCuenta.TextAlign = ContentAlignment.MiddleLeft;
+            btnTipoCuenta.UseVisualStyleBackColor = true;
+            btnTipoCuenta.Click += button4_Click;
             // 
             // btnContabilidad
             // 
@@ -561,6 +564,7 @@
             panelBarraTitulo.ResumeLayout(false);
             panelBarraTitulo.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
@@ -590,7 +594,16 @@
         private Button btnEmpleado;
         private Button btnIngreso;
         private Button btnNomina;
-        private Button button7;
-        private Button button5;
+        // Los errores de declaración duplicada 'button7' y 'button5' 
+        // se eliminaron aquí, confiando en las declaraciones 'btnReporteNomina' y 'btnReporteContabilidad'
+
+        // Corregido: se asume que las declaraciones correctas son las siguientes
+        private Button btnReporteNomina;
+        private Button btnReporteContabilidad;
+
+        private Panel panelHijo;
+        private Label label1;
+        private PictureBox pictureBox2;
+        private PictureBox pictureBox1;
     }
 }
