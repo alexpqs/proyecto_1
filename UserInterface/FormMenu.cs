@@ -8,7 +8,6 @@ namespace UserInterface
 
         // --- CONSTANTES Y LÓGICA PARA EL REDIMENSIONAMIENTO ---
 
-        // El número mágico que indica a Windows qué parte de la ventana es el ratón
         private const int HTCLIENT = 0x1;
         private const int HTCAPTION = 0x2;
         private const int BORDER_SIZE = 10; // El tamaño de la zona del borde para redimensionar
@@ -60,21 +59,18 @@ namespace UserInterface
                     m.Result = (IntPtr)HTRIGHT;
                     return;
                 }
-                // 3. Si no es un borde, pero se hace clic en la zona de arrastre (panelSuperior), 
-                //    se comporta como una barra de título para arrastrarla.
-                //    NOTA: Si usas la lógica de arrastre por MouseDown/Move/Up en panelSuperior, 
-                //          esta parte puede ser redundante o generar conflicto. 
-                //          Mantendremos solo la lógica de arrastre manual que ya tienes en panelSuperior.
-
+                // Si deseas que el panel superior (panelBarraTitulo) también arrastre el formulario
+                // puedes añadir aquí la lógica de verificación del área.
             }
             base.WndProc(ref m);
         }
 
-        // --- Lógica de Movimiento (Ya implementada) ---
+        // --- Lógica de Movimiento (Panel Superior - Arrastre Manual) ---
 
         private void panelSuperior_MouseDown(object sender, MouseEventArgs e)
         {
-            // Reemplaza 'panelSuperior' con el nombre de tu panel/control de agarre
+            // Nota: Si has llamado a tu panel de barra de título 'panelBarraTitulo' en Designer.cs, 
+            // asegúrate de que este manejador esté asociado a ese panel.
             dragging = true;
             startPoint = new Point(e.X, e.Y);
         }
@@ -95,8 +91,7 @@ namespace UserInterface
         }
 
 
-
-
+        // --- Constructor ---
 
         public FormMenu()
         {
@@ -150,7 +145,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Préstamo: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -188,7 +183,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Empleado: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -216,12 +211,13 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Ingreso: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
-        private void button5_Click(object sender, EventArgs e)
+        // --- Botón de Reporte Contabilidad (Anteriormente button5_Click) ---
+        private void btnReporteContabilidad_Click(object sender, EventArgs e)
         {
             try
             {
@@ -243,7 +239,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Reporte Contabilidad: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -270,12 +266,13 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Estado: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        // --- Botón de Balance (Anteriormente button2_Click) ---
+        private void btnBalance_Click(object sender, EventArgs e)
         {
             try
             {
@@ -297,12 +294,13 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Balance: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
-        private void button3_Click(object sender, EventArgs e)
+        // --- Botón de Cuenta (Anteriormente button3_Click) ---
+        private void btnCuenta_Click(object sender, EventArgs e)
         {
             try
             {
@@ -324,12 +322,13 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Cuenta: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
-        private void button4_Click(object sender, EventArgs e)
+        // --- Botón de Tipo Cuenta (Anteriormente button4_Click) ---
+        private void btnTipoCuenta_Click(object sender, EventArgs e)
         {
             try
             {
@@ -351,7 +350,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Tipo Cuenta: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -379,7 +378,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Cabecera: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -435,7 +434,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Reporte: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
@@ -453,9 +452,9 @@ namespace UserInterface
                 FormAutor frmAutor = new FormAutor();
 
                 // 3. Configurar el formulario para ser un control dentro del panel
-                frmAutor.TopLevel = false;          // Indica que no es una ventana principal
-                frmAutor.FormBorderStyle = FormBorderStyle.None; // Quita los bordes
-                frmAutor.Dock = DockStyle.Fill;     // Hace que el formulario ocupe todo el panel
+                frmAutor.TopLevel = false;
+                frmAutor.FormBorderStyle = FormBorderStyle.None;
+                frmAutor.Dock = DockStyle.Fill;
 
                 // 4. Añadir el formulario como control al panelhijo
                 this.panelHijo.Controls.Add(frmAutor);
@@ -471,8 +470,8 @@ namespace UserInterface
             }
         }
 
-
-        private void button7_Click(object sender, EventArgs e)
+        // --- Botón de Reporte Nómina (Anteriormente button7_Click) ---
+        private void btnReporteNomina_Click(object sender, EventArgs e)
         {
             try
             {
@@ -494,7 +493,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Reporte Nómina: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -519,7 +518,8 @@ namespace UserInterface
 
         }
 
-        private void button6_Click(object sender, EventArgs e)
+        // --- Botón de Cabecera Nómina (Anteriormente button6_Click) ---
+        private void btnCabeceraNomina_Click(object sender, EventArgs e)
         {
             try
             {
@@ -541,7 +541,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Cabecera Nómina: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -568,7 +568,7 @@ namespace UserInterface
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al abrir el formulario de Libro: " + ex.Message,
+                MessageBox.Show("Error al abrir el formulario de Valor: " + ex.Message,
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
