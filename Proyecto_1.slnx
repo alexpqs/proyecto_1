@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="BusinessAccessLayer/BusinessAccessLayer.csproj" Id="9ab03b67-da32-471b-a2e1-bbf485188ca7" />
+  <Project Path="BusinessAccessLayer/BusinessLogicLayer.csproj" Id="9ab03b67-da32-471b-a2e1-bbf485188ca7" />
   <Project Path="BusinessEntity/BusinessEntity.csproj" Id="01d66d06-c338-4caa-bb36-f202395ef788" />
   <Project Path="DataAccessLayer/DataAccessLayer.csproj" Id="b7dac224-1601-4bb9-8f83-f0d3cf1943cf" />
   <Project Path="UserInterface/UserInterface.csproj" />

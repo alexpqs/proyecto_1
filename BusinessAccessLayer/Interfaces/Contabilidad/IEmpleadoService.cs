@@ -1,0 +1,10 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace BusinessLogicLayer.Interfaces.Contabilidad
+{
+    internal class IEmpleadoService
+    {
+    }
+}
