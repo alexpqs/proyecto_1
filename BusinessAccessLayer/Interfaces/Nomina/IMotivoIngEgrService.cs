@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace BusinessLogicLayer.Interfaces.Contabilidad
+namespace BusinessLogicLayer.Interfaces.Nomina
 {
     internal class IMotivoIngEgrService
     {

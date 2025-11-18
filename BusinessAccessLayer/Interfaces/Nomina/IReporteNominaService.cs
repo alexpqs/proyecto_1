@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BusinessLogicLayer.Interfaces.Nomina
 {
-    internal class ICuentaService
+    internal class IReporteNominaService
     {
     }
 }

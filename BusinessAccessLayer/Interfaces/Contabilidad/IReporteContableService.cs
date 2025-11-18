@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BusinessLogicLayer.Interfaces.Contabilidad
 {
-    internal class IEmpleadoService
+    internal class IReporteContableService
     {
     }
 }
