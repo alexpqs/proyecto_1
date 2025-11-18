@@ -28,7 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMenu));
             panelContenedor = new Panel();
+            panelHijo = new Panel();
             panelMenu = new Panel();
             panelNomina = new Panel();
             button7 = new Button();
@@ -53,24 +55,41 @@
             btnBibliotica = new Button();
             panelLogo = new Panel();
             panelBarraTitulo = new Panel();
+            label1 = new Label();
+            pictureBox2 = new PictureBox();
+            pictureBox1 = new PictureBox();
             panelContenedor.SuspendLayout();
             panelMenu.SuspendLayout();
             panelNomina.SuspendLayout();
             panelContabilidad.SuspendLayout();
             panelBiblioteca.SuspendLayout();
+            panelBarraTitulo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // panelContenedor
             // 
             panelContenedor.BackColor = SystemColors.ActiveCaption;
+            panelContenedor.Controls.Add(panelHijo);
             panelContenedor.Controls.Add(panelMenu);
             panelContenedor.Controls.Add(panelBarraTitulo);
             panelContenedor.Dock = DockStyle.Fill;
             panelContenedor.Location = new Point(0, 0);
+            panelContenedor.Margin = new Padding(3, 4, 3, 4);
             panelContenedor.Name = "panelContenedor";
-            panelContenedor.Size = new Size(840, 677);
+            panelContenedor.Size = new Size(1250, 903);
             panelContenedor.TabIndex = 0;
             panelContenedor.Paint += panelContenedor_Paint;
+            // 
+            // panelHijo
+            // 
+            panelHijo.BackColor = Color.FromArgb(235, 236, 236);
+            panelHijo.Dock = DockStyle.Fill;
+            panelHijo.Location = new Point(274, 53);
+            panelHijo.Name = "panelHijo";
+            panelHijo.Size = new Size(976, 850);
+            panelHijo.TabIndex = 2;
             // 
             // panelMenu
             // 
@@ -83,9 +102,10 @@
             panelMenu.Controls.Add(btnBibliotica);
             panelMenu.Controls.Add(panelLogo);
             panelMenu.Dock = DockStyle.Left;
-            panelMenu.Location = new Point(0, 40);
+            panelMenu.Location = new Point(0, 53);
+            panelMenu.Margin = new Padding(3, 4, 3, 4);
             panelMenu.Name = "panelMenu";
-            panelMenu.Size = new Size(240, 637);
+            panelMenu.Size = new Size(274, 850);
             panelMenu.TabIndex = 1;
             panelMenu.Paint += panel1_Paint;
             // 
@@ -97,9 +117,10 @@
             panelNomina.Controls.Add(btnEmpleado);
             panelNomina.Controls.Add(btnIngreso);
             panelNomina.Dock = DockStyle.Top;
-            panelNomina.Location = new Point(0, 470);
+            panelNomina.Location = new Point(0, 626);
+            panelNomina.Margin = new Padding(3, 4, 3, 4);
             panelNomina.Name = "panelNomina";
-            panelNomina.Size = new Size(240, 155);
+            panelNomina.Size = new Size(274, 207);
             panelNomina.TabIndex = 7;
             // 
             // button7
@@ -109,11 +130,12 @@
             button7.FlatStyle = FlatStyle.Flat;
             button7.Font = new Font("Segoe UI Symbol", 11.25F);
             button7.ForeColor = SystemColors.AppWorkspace;
-            button7.Location = new Point(0, 109);
+            button7.Location = new Point(0, 146);
+            button7.Margin = new Padding(3, 4, 3, 4);
             button7.Name = "button7";
-            button7.Padding = new Padding(40, 0, 0, 0);
+            button7.Padding = new Padding(46, 0, 0, 0);
             button7.RightToLeft = RightToLeft.No;
-            button7.Size = new Size(240, 26);
+            button7.Size = new Size(274, 35);
             button7.TabIndex = 6;
             button7.Text = "Reporte";
             button7.TextAlign = ContentAlignment.MiddleLeft;
@@ -127,15 +149,17 @@
             btnValor.FlatStyle = FlatStyle.Flat;
             btnValor.Font = new Font("Segoe UI Symbol", 11.25F);
             btnValor.ForeColor = SystemColors.AppWorkspace;
-            btnValor.Location = new Point(0, 83);
+            btnValor.Location = new Point(0, 111);
+            btnValor.Margin = new Padding(3, 4, 3, 4);
             btnValor.Name = "btnValor";
-            btnValor.Padding = new Padding(40, 0, 0, 0);
+            btnValor.Padding = new Padding(46, 0, 0, 0);
             btnValor.RightToLeft = RightToLeft.No;
-            btnValor.Size = new Size(240, 26);
+            btnValor.Size = new Size(274, 35);
             btnValor.TabIndex = 5;
             btnValor.Text = "Valor";
             btnValor.TextAlign = ContentAlignment.MiddleLeft;
             btnValor.UseVisualStyleBackColor = true;
+            btnValor.Click += btnValor_Click;
             // 
             // button6
             // 
@@ -144,15 +168,17 @@
             button6.FlatStyle = FlatStyle.Flat;
             button6.Font = new Font("Segoe UI Symbol", 11.25F);
             button6.ForeColor = SystemColors.AppWorkspace;
-            button6.Location = new Point(0, 57);
+            button6.Location = new Point(0, 76);
+            button6.Margin = new Padding(3, 4, 3, 4);
             button6.Name = "button6";
-            button6.Padding = new Padding(40, 0, 0, 0);
+            button6.Padding = new Padding(46, 0, 0, 0);
             button6.RightToLeft = RightToLeft.No;
-            button6.Size = new Size(240, 26);
+            button6.Size = new Size(274, 35);
             button6.TabIndex = 4;
             button6.Text = "Cabecera";
             button6.TextAlign = ContentAlignment.MiddleLeft;
             button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
             // 
             // btnEmpleado
             // 
@@ -161,11 +187,12 @@
             btnEmpleado.FlatStyle = FlatStyle.Flat;
             btnEmpleado.Font = new Font("Segoe UI Symbol", 11.25F);
             btnEmpleado.ForeColor = SystemColors.AppWorkspace;
-            btnEmpleado.Location = new Point(0, 31);
+            btnEmpleado.Location = new Point(0, 41);
+            btnEmpleado.Margin = new Padding(3, 4, 3, 4);
             btnEmpleado.Name = "btnEmpleado";
-            btnEmpleado.Padding = new Padding(40, 0, 0, 0);
+            btnEmpleado.Padding = new Padding(46, 0, 0, 0);
             btnEmpleado.RightToLeft = RightToLeft.No;
-            btnEmpleado.Size = new Size(240, 26);
+            btnEmpleado.Size = new Size(274, 35);
             btnEmpleado.TabIndex = 3;
             btnEmpleado.Text = "Empleado";
             btnEmpleado.TextAlign = ContentAlignment.MiddleLeft;
@@ -180,10 +207,11 @@
             btnIngreso.Font = new Font("Segoe UI Symbol", 11.25F);
             btnIngreso.ForeColor = SystemColors.AppWorkspace;
             btnIngreso.Location = new Point(0, 0);
+            btnIngreso.Margin = new Padding(3, 4, 3, 4);
             btnIngreso.Name = "btnIngreso";
-            btnIngreso.Padding = new Padding(40, 0, 0, 0);
+            btnIngreso.Padding = new Padding(46, 0, 0, 0);
             btnIngreso.RightToLeft = RightToLeft.No;
-            btnIngreso.Size = new Size(240, 31);
+            btnIngreso.Size = new Size(274, 41);
             btnIngreso.TabIndex = 2;
             btnIngreso.Text = "Ingreso";
             btnIngreso.TextAlign = ContentAlignment.MiddleLeft;
@@ -197,10 +225,11 @@
             btnNomina.FlatStyle = FlatStyle.Flat;
             btnNomina.Font = new Font("Segoe UI Symbol", 11.25F, FontStyle.Bold);
             btnNomina.ForeColor = SystemColors.AppWorkspace;
-            btnNomina.Location = new Point(0, 425);
+            btnNomina.Location = new Point(0, 566);
+            btnNomina.Margin = new Padding(3, 4, 3, 4);
             btnNomina.Name = "btnNomina";
-            btnNomina.Padding = new Padding(15, 0, 0, 0);
-            btnNomina.Size = new Size(240, 45);
+            btnNomina.Padding = new Padding(17, 0, 0, 0);
+            btnNomina.Size = new Size(274, 60);
             btnNomina.TabIndex = 6;
             btnNomina.Text = "Nomina";
             btnNomina.TextAlign = ContentAlignment.MiddleLeft;
@@ -215,9 +244,10 @@
             panelContabilidad.Controls.Add(button3);
             panelContabilidad.Controls.Add(button4);
             panelContabilidad.Dock = DockStyle.Top;
-            panelContabilidad.Location = new Point(0, 290);
+            panelContabilidad.Location = new Point(0, 386);
+            panelContabilidad.Margin = new Padding(3, 4, 3, 4);
             panelContabilidad.Name = "panelContabilidad";
-            panelContabilidad.Size = new Size(240, 135);
+            panelContabilidad.Size = new Size(274, 180);
             panelContabilidad.TabIndex = 5;
             // 
             // button5
@@ -227,11 +257,12 @@
             button5.FlatStyle = FlatStyle.Flat;
             button5.Font = new Font("Segoe UI Symbol", 11.25F);
             button5.ForeColor = SystemColors.AppWorkspace;
-            button5.Location = new Point(0, 104);
+            button5.Location = new Point(0, 140);
+            button5.Margin = new Padding(3, 4, 3, 4);
             button5.Name = "button5";
-            button5.Padding = new Padding(40, 0, 0, 0);
+            button5.Padding = new Padding(46, 0, 0, 0);
             button5.RightToLeft = RightToLeft.No;
-            button5.Size = new Size(240, 26);
+            button5.Size = new Size(274, 35);
             button5.TabIndex = 6;
             button5.Text = "Reporte";
             button5.TextAlign = ContentAlignment.MiddleLeft;
@@ -245,11 +276,12 @@
             btnEstado.FlatStyle = FlatStyle.Flat;
             btnEstado.Font = new Font("Segoe UI Symbol", 11.25F);
             btnEstado.ForeColor = SystemColors.AppWorkspace;
-            btnEstado.Location = new Point(0, 78);
+            btnEstado.Location = new Point(0, 105);
+            btnEstado.Margin = new Padding(3, 4, 3, 4);
             btnEstado.Name = "btnEstado";
-            btnEstado.Padding = new Padding(40, 0, 0, 0);
+            btnEstado.Padding = new Padding(46, 0, 0, 0);
             btnEstado.RightToLeft = RightToLeft.No;
-            btnEstado.Size = new Size(240, 26);
+            btnEstado.Size = new Size(274, 35);
             btnEstado.TabIndex = 5;
             btnEstado.Text = "Estado";
             btnEstado.TextAlign = ContentAlignment.MiddleLeft;
@@ -263,11 +295,12 @@
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI Symbol", 11.25F);
             button2.ForeColor = SystemColors.AppWorkspace;
-            button2.Location = new Point(0, 52);
+            button2.Location = new Point(0, 70);
+            button2.Margin = new Padding(3, 4, 3, 4);
             button2.Name = "button2";
-            button2.Padding = new Padding(40, 0, 0, 0);
+            button2.Padding = new Padding(46, 0, 0, 0);
             button2.RightToLeft = RightToLeft.No;
-            button2.Size = new Size(240, 26);
+            button2.Size = new Size(274, 35);
             button2.TabIndex = 4;
             button2.Text = "Balance";
             button2.TextAlign = ContentAlignment.MiddleLeft;
@@ -281,11 +314,12 @@
             button3.FlatStyle = FlatStyle.Flat;
             button3.Font = new Font("Segoe UI Symbol", 11.25F);
             button3.ForeColor = SystemColors.AppWorkspace;
-            button3.Location = new Point(0, 26);
+            button3.Location = new Point(0, 35);
+            button3.Margin = new Padding(3, 4, 3, 4);
             button3.Name = "button3";
-            button3.Padding = new Padding(40, 0, 0, 0);
+            button3.Padding = new Padding(46, 0, 0, 0);
             button3.RightToLeft = RightToLeft.No;
-            button3.Size = new Size(240, 26);
+            button3.Size = new Size(274, 35);
             button3.TabIndex = 3;
             button3.Text = "Cuenta";
             button3.TextAlign = ContentAlignment.MiddleLeft;
@@ -300,10 +334,11 @@
             button4.Font = new Font("Segoe UI Symbol", 11.25F);
             button4.ForeColor = SystemColors.AppWorkspace;
             button4.Location = new Point(0, 0);
+            button4.Margin = new Padding(3, 4, 3, 4);
             button4.Name = "button4";
-            button4.Padding = new Padding(40, 0, 0, 0);
+            button4.Padding = new Padding(46, 0, 0, 0);
             button4.RightToLeft = RightToLeft.No;
-            button4.Size = new Size(240, 26);
+            button4.Size = new Size(274, 35);
             button4.TabIndex = 2;
             button4.Text = "Tipo Cuenta";
             button4.TextAlign = ContentAlignment.MiddleLeft;
@@ -317,10 +352,11 @@
             btnContabilidad.FlatStyle = FlatStyle.Flat;
             btnContabilidad.Font = new Font("Segoe UI Symbol", 11.25F, FontStyle.Bold);
             btnContabilidad.ForeColor = SystemColors.AppWorkspace;
-            btnContabilidad.Location = new Point(0, 245);
+            btnContabilidad.Location = new Point(0, 326);
+            btnContabilidad.Margin = new Padding(3, 4, 3, 4);
             btnContabilidad.Name = "btnContabilidad";
-            btnContabilidad.Padding = new Padding(15, 0, 0, 0);
-            btnContabilidad.Size = new Size(240, 45);
+            btnContabilidad.Padding = new Padding(17, 0, 0, 0);
+            btnContabilidad.Size = new Size(274, 60);
             btnContabilidad.TabIndex = 4;
             btnContabilidad.Text = "Contabilidad";
             btnContabilidad.TextAlign = ContentAlignment.MiddleLeft;
@@ -334,9 +370,10 @@
             panelBiblioteca.Controls.Add(btnLibro);
             panelBiblioteca.Controls.Add(btnAutor);
             panelBiblioteca.Dock = DockStyle.Top;
-            panelBiblioteca.Location = new Point(0, 115);
+            panelBiblioteca.Location = new Point(0, 153);
+            panelBiblioteca.Margin = new Padding(3, 4, 3, 4);
             panelBiblioteca.Name = "panelBiblioteca";
-            panelBiblioteca.Size = new Size(240, 130);
+            panelBiblioteca.Size = new Size(274, 173);
             panelBiblioteca.TabIndex = 2;
             panelBiblioteca.Paint += panel2_Paint_1;
             // 
@@ -347,11 +384,12 @@
             btnReporte.FlatStyle = FlatStyle.Flat;
             btnReporte.Font = new Font("Segoe UI Symbol", 11.25F);
             btnReporte.ForeColor = SystemColors.AppWorkspace;
-            btnReporte.Location = new Point(0, 104);
+            btnReporte.Location = new Point(0, 140);
+            btnReporte.Margin = new Padding(3, 4, 3, 4);
             btnReporte.Name = "btnReporte";
-            btnReporte.Padding = new Padding(40, 0, 0, 0);
+            btnReporte.Padding = new Padding(46, 0, 0, 0);
             btnReporte.RightToLeft = RightToLeft.No;
-            btnReporte.Size = new Size(240, 26);
+            btnReporte.Size = new Size(274, 35);
             btnReporte.TabIndex = 6;
             btnReporte.Text = "Reporte";
             btnReporte.TextAlign = ContentAlignment.MiddleLeft;
@@ -365,11 +403,12 @@
             btnPrestamo.FlatStyle = FlatStyle.Flat;
             btnPrestamo.Font = new Font("Segoe UI Symbol", 11.25F);
             btnPrestamo.ForeColor = SystemColors.AppWorkspace;
-            btnPrestamo.Location = new Point(0, 78);
+            btnPrestamo.Location = new Point(0, 105);
+            btnPrestamo.Margin = new Padding(3, 4, 3, 4);
             btnPrestamo.Name = "btnPrestamo";
-            btnPrestamo.Padding = new Padding(40, 0, 0, 0);
+            btnPrestamo.Padding = new Padding(46, 0, 0, 0);
             btnPrestamo.RightToLeft = RightToLeft.No;
-            btnPrestamo.Size = new Size(240, 26);
+            btnPrestamo.Size = new Size(274, 35);
             btnPrestamo.TabIndex = 5;
             btnPrestamo.Text = "Prestamo";
             btnPrestamo.TextAlign = ContentAlignment.MiddleLeft;
@@ -383,11 +422,12 @@
             btnCabecera.FlatStyle = FlatStyle.Flat;
             btnCabecera.Font = new Font("Segoe UI Symbol", 11.25F);
             btnCabecera.ForeColor = SystemColors.AppWorkspace;
-            btnCabecera.Location = new Point(0, 52);
+            btnCabecera.Location = new Point(0, 70);
+            btnCabecera.Margin = new Padding(3, 4, 3, 4);
             btnCabecera.Name = "btnCabecera";
-            btnCabecera.Padding = new Padding(40, 0, 0, 0);
+            btnCabecera.Padding = new Padding(46, 0, 0, 0);
             btnCabecera.RightToLeft = RightToLeft.No;
-            btnCabecera.Size = new Size(240, 26);
+            btnCabecera.Size = new Size(274, 35);
             btnCabecera.TabIndex = 4;
             btnCabecera.Text = "Cabecera";
             btnCabecera.TextAlign = ContentAlignment.MiddleLeft;
@@ -401,11 +441,12 @@
             btnLibro.FlatStyle = FlatStyle.Flat;
             btnLibro.Font = new Font("Segoe UI Symbol", 11.25F);
             btnLibro.ForeColor = SystemColors.AppWorkspace;
-            btnLibro.Location = new Point(0, 26);
+            btnLibro.Location = new Point(0, 35);
+            btnLibro.Margin = new Padding(3, 4, 3, 4);
             btnLibro.Name = "btnLibro";
-            btnLibro.Padding = new Padding(40, 0, 0, 0);
+            btnLibro.Padding = new Padding(46, 0, 0, 0);
             btnLibro.RightToLeft = RightToLeft.No;
-            btnLibro.Size = new Size(240, 26);
+            btnLibro.Size = new Size(274, 35);
             btnLibro.TabIndex = 3;
             btnLibro.Text = "Libro";
             btnLibro.TextAlign = ContentAlignment.MiddleLeft;
@@ -420,10 +461,11 @@
             btnAutor.Font = new Font("Segoe UI Symbol", 11.25F);
             btnAutor.ForeColor = SystemColors.AppWorkspace;
             btnAutor.Location = new Point(0, 0);
+            btnAutor.Margin = new Padding(3, 4, 3, 4);
             btnAutor.Name = "btnAutor";
-            btnAutor.Padding = new Padding(40, 0, 0, 0);
+            btnAutor.Padding = new Padding(46, 0, 0, 0);
             btnAutor.RightToLeft = RightToLeft.No;
-            btnAutor.Size = new Size(240, 26);
+            btnAutor.Size = new Size(274, 35);
             btnAutor.TabIndex = 2;
             btnAutor.Text = "Autor";
             btnAutor.TextAlign = ContentAlignment.MiddleLeft;
@@ -437,10 +479,11 @@
             btnBibliotica.FlatStyle = FlatStyle.Flat;
             btnBibliotica.Font = new Font("Segoe UI Symbol", 11.25F, FontStyle.Bold);
             btnBibliotica.ForeColor = SystemColors.AppWorkspace;
-            btnBibliotica.Location = new Point(0, 70);
+            btnBibliotica.Location = new Point(0, 93);
+            btnBibliotica.Margin = new Padding(3, 4, 3, 4);
             btnBibliotica.Name = "btnBibliotica";
-            btnBibliotica.Padding = new Padding(15, 0, 0, 0);
-            btnBibliotica.Size = new Size(240, 45);
+            btnBibliotica.Padding = new Padding(17, 0, 0, 0);
+            btnBibliotica.Size = new Size(274, 60);
             btnBibliotica.TabIndex = 3;
             btnBibliotica.Text = "Biblioteca";
             btnBibliotica.TextAlign = ContentAlignment.MiddleLeft;
@@ -450,27 +493,71 @@
             // 
             panelLogo.Dock = DockStyle.Top;
             panelLogo.Location = new Point(0, 0);
+            panelLogo.Margin = new Padding(3, 4, 3, 4);
             panelLogo.Name = "panelLogo";
-            panelLogo.Size = new Size(240, 70);
+            panelLogo.Size = new Size(274, 93);
             panelLogo.TabIndex = 2;
             // 
             // panelBarraTitulo
             // 
-            panelBarraTitulo.BackColor = Color.FromArgb(0, 100, 182);
+            panelBarraTitulo.BackColor = Color.FromArgb(46, 64, 87);
+            panelBarraTitulo.Controls.Add(label1);
+            panelBarraTitulo.Controls.Add(pictureBox2);
+            panelBarraTitulo.Controls.Add(pictureBox1);
             panelBarraTitulo.Dock = DockStyle.Top;
             panelBarraTitulo.Location = new Point(0, 0);
+            panelBarraTitulo.Margin = new Padding(3, 4, 3, 4);
             panelBarraTitulo.Name = "panelBarraTitulo";
-            panelBarraTitulo.Size = new Size(840, 40);
+            panelBarraTitulo.Size = new Size(1250, 53);
             panelBarraTitulo.TabIndex = 0;
+            panelBarraTitulo.MouseDown += panelSuperior_MouseDown;
+            panelBarraTitulo.MouseMove += panelSuperior_MouseMove;
+            panelBarraTitulo.MouseUp += panelSuperior_MouseUp;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Symbol", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.AppWorkspace;
+            label1.Location = new Point(12, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(61, 25);
+            label1.TabIndex = 2;
+            label1.Text = "Menu";
+            label1.Click += label1_Click;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(1152, 9);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(44, 38);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 3;
+            pictureBox2.TabStop = false;
+            pictureBox2.Click += pictureBox2_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.cancel_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24;
+            pictureBox1.Location = new Point(1202, 9);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(36, 38);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 2;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
             // 
             // FormMenu
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(840, 677);
+            ClientSize = new Size(1250, 903);
             Controls.Add(panelContenedor);
             FormBorderStyle = FormBorderStyle.None;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "FormMenu";
+            Opacity = 0.9D;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Form1";
             panelContenedor.ResumeLayout(false);
@@ -478,6 +565,10 @@
             panelNomina.ResumeLayout(false);
             panelContabilidad.ResumeLayout(false);
             panelBiblioteca.ResumeLayout(false);
+            panelBarraTitulo.ResumeLayout(false);
+            panelBarraTitulo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
@@ -508,5 +599,9 @@
         private Button btnNomina;
         private Button button7;
         private Button button5;
+        private PictureBox pictureBox2;
+        private PictureBox pictureBox1;
+        private Label label1;
+        private Panel panelHijo;
     }
 }

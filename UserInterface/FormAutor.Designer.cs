@@ -33,19 +33,22 @@
             // 
             // panel1
             // 
-            panel1.Location = new Point(358, 98);
+            panel1.Location = new Point(409, 131);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(200, 100);
+            panel1.Size = new Size(229, 133);
             panel1.TabIndex = 0;
             // 
             // FormAutor
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(914, 600);
             Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.None;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "FormAutor";
-            Text = "Form1";
+            Text = "Autor";
             ResumeLayout(false);
         }
 
